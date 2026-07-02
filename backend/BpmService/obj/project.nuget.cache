@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "ciZ9SFpEAFc=",
+  "success": true,
+  "projectFilePath": "/Users/alkimaytac/Desktop/bpm-app/backend/BpmService/BpmService.csproj",
+  "expectedPackageFiles": [
+    "/Users/alkimaytac/.nuget/packages/microsoft.aspnetcore.openapi/10.0.9/microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "/Users/alkimaytac/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "'Microsoft.OpenApi' 2.0.0 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-v5pm-xwqc-g5wc güvenlik açığı var",
+      "projectPath": "/Users/alkimaytac/Desktop/bpm-app/backend/BpmService/BpmService.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/alkimaytac/Desktop/bpm-app/backend/BpmService/BpmService.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
